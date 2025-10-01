@@ -39,52 +39,52 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/0-intro/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/00-intro/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/1-types-input-output/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/01-types-input-output/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/2-if-for-array/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/02-if-for-array/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/3-for-a-while/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/03-for-a-while/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/4-loops/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/04-loops/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/5-function/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/05-function/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/6-data-types/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/06-data-types/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/7-pointers-arrays/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/07-pointers-arrays/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/8-pointers-strings/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/08-pointers-strings/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/9-double-pointers/cmake_install.cmake")
+  include("D:/codes/cpl/cpl_on_class/cmake-build-debug/09-double-pointers/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
