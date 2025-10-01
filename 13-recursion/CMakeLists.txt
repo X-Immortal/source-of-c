@@ -1,0 +1,5 @@
+add_executable(stairs stairs.c)
+add_executable(min-re min-re.c)
+add_executable(gcd-re gcd-re.c)
+add_executable(bsearch-re bsearch-re.c)
+add_executable(mergesort mergesort.c)

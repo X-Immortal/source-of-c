@@ -1,0 +1,3 @@
+E:\software\toolbox\CLion\bin\cmake\win\x64\bin\cmake.exe -E rm -f CMakeFiles\pointer.dir/objects.a
+E:\software\toolbox\CLion\bin\mingw\bin\ar.exe qc CMakeFiles\pointer.dir/objects.a @CMakeFiles\pointer.dir\objects1.rsp
+E:\software\toolbox\CLion\bin\mingw\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\pointer.dir/objects.a -Wl,--no-whole-archive -o pointer.exe -Wl,--out-implib,libpointer.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\pointer.dir\linkLibs.rsp

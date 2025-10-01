@@ -1,0 +1,5 @@
+add_executable(leap-f leap-f.c)
+add_executable(primes-f primes-f.c)
+add_executable(binary-search-f binary-search-f.c)
+add_executable(palindrome-f palindrome-f.c)
+add_executable(selection-sort-f selection-sort-f.c)

@@ -1,0 +1,3 @@
+E:\software\toolbox\CLion\bin\cmake\win\x64\bin\cmake.exe -E rm -f CMakeFiles\palindrome-f.dir/objects.a
+E:\software\toolbox\CLion\bin\mingw\bin\ar.exe qc CMakeFiles\palindrome-f.dir/objects.a @CMakeFiles\palindrome-f.dir\objects1.rsp
+E:\software\toolbox\CLion\bin\mingw\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\palindrome-f.dir/objects.a -Wl,--no-whole-archive -o palindrome-f.exe -Wl,--out-implib,libpalindrome-f.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\palindrome-f.dir\linkLibs.rsp

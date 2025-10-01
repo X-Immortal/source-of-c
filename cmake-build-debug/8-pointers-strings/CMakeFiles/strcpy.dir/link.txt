@@ -1,0 +1,3 @@
+E:\software\toolbox\CLion\bin\cmake\win\x64\bin\cmake.exe -E rm -f CMakeFiles\strcpy.dir/objects.a
+E:\software\toolbox\CLion\bin\mingw\bin\ar.exe qc CMakeFiles\strcpy.dir/objects.a @CMakeFiles\strcpy.dir\objects1.rsp
+E:\software\toolbox\CLion\bin\mingw\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\strcpy.dir/objects.a -Wl,--no-whole-archive -o strcpy.exe -Wl,--out-implib,libstrcpy.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\strcpy.dir\linkLibs.rsp

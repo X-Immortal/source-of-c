@@ -1,0 +1,3 @@
+E:\software\toolbox\CLion\bin\cmake\win\x64\bin\cmake.exe -E rm -f CMakeFiles\str-literals.dir/objects.a
+E:\software\toolbox\CLion\bin\mingw\bin\ar.exe qc CMakeFiles\str-literals.dir/objects.a @CMakeFiles\str-literals.dir\objects1.rsp
+E:\software\toolbox\CLion\bin\mingw\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\str-literals.dir/objects.a -Wl,--no-whole-archive -o str-literals.exe -Wl,--out-implib,libstr-literals.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\str-literals.dir\linkLibs.rsp
